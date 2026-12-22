@@ -1,0 +1,11 @@
+name: Outlook 去广告
+desc: 纯分流规则拦截 iOS 版 Microsoft Outlook 原生广告及广告归因域名，无需开启 MITM，不影响正常邮件收发与账号同步。
+category: 去广告
+author: AmPlace
+
+rules:
+  - DOMAIN-SUFFIX,adnxs.com,REJECT
+  - DOMAIN,adsdk.bing.net,REJECT
+  - DOMAIN,mobileads.microsoft.com,REJECT
+  - DOMAIN,outlookads.live.com,REJECT
+  - DOMAIN,skan.singular.net,REJECT

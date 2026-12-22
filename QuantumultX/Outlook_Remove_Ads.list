@@ -1,0 +1,15 @@
+# Outlook 去广告（Quantumult X 远程分流规则）
+# Author: AmPlace
+# Homepage: https://github.com/AmPlace/Outlook-Remove-Ads-iOS
+# Date: 2026-12-22
+# 纯分流规则，无需开启 MITM
+
+# Xandr / AppNexus SSP（覆盖 msft-ssp.adnxs.com、msft-ssp-apac.adnxs.com、acdn.adnxs.com、mediation.adnxs.com、*-ib.adnxs.com 等）
+HOST-SUFFIX,adnxs.com,reject
+# Microsoft / Bing 广告 SDK
+HOST,adsdk.bing.net,reject
+# Microsoft 移动端兜底广告域名
+HOST,mobileads.microsoft.com,reject
+HOST,outlookads.live.com,reject
+# Singular 广告归因追踪 SDK
+HOST,skan.singular.net,reject
